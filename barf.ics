@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//barf//bestellung//DE
+CALSCALE:GREGORIAN
+X-WR-CALNAME:BARF
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:barf-lehner-s-20261214@barf
+DTSTAMP:20261210T120458Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:BARF bestellen: Lehner's (erstes fehlt Mo 21.12.)
+DESCRIPTION:Bestellung für 3 Wochen ab Mo 21.12. (Bestand vom 10.12.2026\,
+  Plan 700 g pro BARF-Tag).\nRindfleisch durchwachsen: 1\,9 kg\nRindfleisch
+  mager: 1\,1 kg\nPansen grün: 1\,3 kg\nHühnerkarkasse: 1\,3 kg\nRinderni
+ ere: 0\,4 kg\n\nVorrat laut Plan:\nRindfleisch durchwachsen: reicht bis Mi
+  23.12.\nRindfleisch mager: reicht bis Mo 21.12.\nPansen grün: reicht bis
+  So 20.12.\nHühnerkarkasse: reicht bis Fr 25.12.\nRinderleber: reicht bis
+  Mi 13.01.\nRinderniere: reicht bis So 20.12.\n\nLehner's hat Di–Fr vorm
+ ittags geöffnet\, über die Feiertage vorher anrufen.\n\nNach der Lieferu
+ ng neuen Bestand an Claude melden.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BARF bestellen: Lehner's
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barf-wundertier-barfgold-20261212@barf
+DTSTAMP:20261210T120458Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BARF bestellen: Wundertier (Barfgold) (erstes fehlt Sa 19.12.)
+DESCRIPTION:Bestellung für 3 Wochen ab Sa 19.12. (Bestand vom 10.12.2026\,
+  Plan 700 g pro BARF-Tag).\nHühnermägen: 0\,5 kg\nKalbsmilz: 0\,5 kg\n\n
+ Vorrat laut Plan:\nHühnerherzen: reicht bis Fr 05.02.\nHühnermägen: rei
+ cht bis Fr 18.12.\nKalbsmilz: reicht bis Mi 23.12.\n\nNach der Lieferung n
+ euen Bestand an Claude melden.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BARF bestellen: Wundertier (Barfgold)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
