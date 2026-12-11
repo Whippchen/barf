@@ -6,7 +6,7 @@ X-WR-CALNAME:BARF
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:barf-lehner-s-20261214@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 18.12.)
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270107@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 13.01.)
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270128@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 03.02.)
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270218@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 24.02.)
@@ -87,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270311@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 17.03.)
@@ -107,10 +107,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20261212@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:BARF bestellen: Barfgold (abholen bis Fr 18.12.)
+SUMMARY:Barfgold besorgen (bis Fr 18.12.)
 DESCRIPTION:Alles für Sa 19.12. bis einschl. Fr 08.01..\nSpätestens Fr 18
  .12. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nKalbsmilz: 0\,5 kg\
  nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nBestand 
@@ -119,16 +119,16 @@ DESCRIPTION:Alles für Sa 19.12. bis einschl. Fr 08.01..\nSpätestens Fr 18
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Barfgold (abholen bis Fr 18.12.)
+DESCRIPTION:Barfgold besorgen (bis Fr 18.12.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270102@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:BARF bestellen: Barfgold (abholen bis Fr 08.01.)
+SUMMARY:Barfgold besorgen (bis Fr 08.01.)
 DESCRIPTION:Alles für Sa 09.01. bis einschl. Fr 29.01..\nSpätestens Fr 08
  .01. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nKalbsmilz: 0\,5 kg\
  nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nVorschau
@@ -138,16 +138,16 @@ DESCRIPTION:Alles für Sa 09.01. bis einschl. Fr 29.01..\nSpätestens Fr 08
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Barfgold (abholen bis Fr 08.01.)
+DESCRIPTION:Barfgold besorgen (bis Fr 08.01.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270123@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:BARF bestellen: Barfgold (abholen bis Fr 29.01.)
+SUMMARY:Barfgold besorgen (bis Fr 29.01.)
 DESCRIPTION:Alles für Sa 30.01. bis einschl. Fr 19.02..\nSpätestens Fr 29
  .01. holen.\n\nEinkaufsliste:\nHühnerherzen: 0\,5 kg\nHühnermägen: 0\,5
   kg\nKalbsmilz: 0\,5 kg\n\nVorschau: gilt\, wenn die vorige Bestellung wie
@@ -156,16 +156,16 @@ DESCRIPTION:Alles für Sa 30.01. bis einschl. Fr 19.02..\nSpätestens Fr 29
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Barfgold (abholen bis Fr 29.01.)
+DESCRIPTION:Barfgold besorgen (bis Fr 29.01.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270213@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:BARF bestellen: Barfgold (abholen bis Fr 19.02.)
+SUMMARY:Barfgold besorgen (bis Fr 19.02.)
 DESCRIPTION:Alles für Sa 20.02. bis einschl. Fr 12.03..\nSpätestens Fr 19
  .02. holen.\n\nEinkaufsliste:\nHühnermägen: 1\,0 kg\nKalbsmilz: 0\,5 kg\
  nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nVorschau
@@ -175,16 +175,16 @@ DESCRIPTION:Alles für Sa 20.02. bis einschl. Fr 12.03..\nSpätestens Fr 19
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Barfgold (abholen bis Fr 19.02.)
+DESCRIPTION:Barfgold besorgen (bis Fr 19.02.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270309@barf
-DTSTAMP:20261211T133455Z
+DTSTAMP:20261211T171421Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-SUMMARY:BARF bestellen: Barfgold (abholen bis Mo 15.03.)
+SUMMARY:Barfgold besorgen (bis Mo 15.03.)
 DESCRIPTION:Alles für Di 16.03. bis einschl. Mo 05.04..\nSpätestens Mo 15
  .03. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nKalbsmilz: 0\,5 kg\
  nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nVorschau
@@ -194,7 +194,7 @@ DESCRIPTION:Alles für Di 16.03. bis einschl. Mo 05.04..\nSpätestens Mo 15
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Barfgold (abholen bis Mo 15.03.)
+DESCRIPTION:Barfgold besorgen (bis Mo 15.03.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
