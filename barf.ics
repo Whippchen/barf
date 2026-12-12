@@ -6,15 +6,15 @@ X-WR-CALNAME:BARF
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:barf-lehner-s-20261214@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 18.12.)
 DESCRIPTION:Alles für Mo 21.12. bis einschl. Di 12.01..\nAbholen späteste
  ns Fr 18.12. (Lehner's: Di–Fr vormittags).\nBetriebsferien 24.12.–10.0
  1.2027: Menge reicht bis zur ersten Abholung danach (Di 12.01.).\n\nEinkau
- fsliste:\nRindfleisch durchwachsen: 1\,9 kg\nRindfleisch mager: 1\,4 kg\nP
- ansen grün: 1\,6 kg\nHühnerkarkasse: 1\,5 kg\nRinderniere: 0\,5 kg\nNich
+ fsliste:\nRindfleisch durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nP
+ ansen grün: 2\,0 kg\nHühnerkarkasse: 1\,5 kg\nRinderniere: 0\,5 kg\nNich
  t nötig: Rinderleber (reicht bis zur nächsten Fahrt).\n\nBestand vom 10.
  12.2026\, Plan 700 g pro BARF-Tag. Nach dem Einkauf neuen Bestand an Claud
  e melden.
@@ -27,14 +27,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270107@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 13.01.)
 DESCRIPTION:Alles für Do 14.01. bis einschl. Mi 03.02..\nAbholen späteste
  ns Mi 13.01. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 1\,9 kg\nRindfleisch mager: 1\,4 kg\nPansen grün: 1\,2 kg
- \nHühnerkarkasse: 1\,7 kg\nRinderleber: 0\,6 kg\nRinderniere: 0\,4 kg\n\n
+ h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,0 kg
+ \nHühnerkarkasse: 2\,0 kg\nRinderleber: 1\,0 kg\nRinderniere: 0\,5 kg\n\n
  Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
  Bestand vom 10.12.2026\, Plan 700 g pro BARF-Tag. Nach dem Einkauf neuen B
  estand an Claude melden.
@@ -47,14 +47,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270128@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 03.02.)
 DESCRIPTION:Alles für Do 04.02. bis einschl. Mi 24.02..\nAbholen späteste
  ns Mi 03.02. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,3 kg\nPansen grün: 1\,3 kg
- \nHühnerkarkasse: 1\,8 kg\nRinderleber: 0\,6 kg\nRinderniere: 0\,4 kg\n\n
+ h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
+ \nHühnerkarkasse: 1\,5 kg\nRinderleber: 0\,5 kg\nRinderniere: 0\,5 kg\n\n
  Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
  Bestand vom 10.12.2026\, Plan 700 g pro BARF-Tag. Nach dem Einkauf neuen B
  estand an Claude melden.
@@ -67,14 +67,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270218@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 24.02.)
 DESCRIPTION:Alles für Do 25.02. bis einschl. Mi 17.03..\nAbholen späteste
  ns Mi 24.02. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 1\,9 kg\nRindfleisch mager: 1\,4 kg\nPansen grün: 1\,2 kg
- \nHühnerkarkasse: 1\,7 kg\nRinderleber: 0\,6 kg\nRinderniere: 0\,4 kg\n\n
+ h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,0 kg\nPansen grün: 1\,0 kg
+ \nHühnerkarkasse: 2\,0 kg\nRinderleber: 0\,5 kg\nRinderniere: 0\,5 kg\n\n
  Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
  Bestand vom 10.12.2026\, Plan 700 g pro BARF-Tag. Nach dem Einkauf neuen B
  estand an Claude melden.
@@ -87,14 +87,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270311@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 17.03.)
 DESCRIPTION:Alles für Do 18.03. bis einschl. Mi 07.04..\nAbholen späteste
  ns Mi 17.03. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 1\,9 kg\nRindfleisch mager: 1\,4 kg\nPansen grün: 1\,3 kg
- \nHühnerkarkasse: 1\,7 kg\nRinderleber: 0\,6 kg\nRinderniere: 0\,5 kg\n\n
+ h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
+ \nHühnerkarkasse: 1\,5 kg\nRinderleber: 0\,5 kg\nRinderniere: 0\,5 kg\n\n
  Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
  Bestand vom 10.12.2026\, Plan 700 g pro BARF-Tag. Nach dem Einkauf neuen B
  estand an Claude melden.
@@ -107,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20261212@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Barfgold besorgen (bis Fr 18.12.)
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270102@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Barfgold besorgen (bis Fr 08.01.)
@@ -144,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270123@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Barfgold besorgen (bis Fr 29.01.)
@@ -162,7 +162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270213@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Barfgold besorgen (bis Fr 19.02.)
@@ -181,7 +181,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270309@barf
-DTSTAMP:20261211T171421Z
+DTSTAMP:20261212T192551Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Barfgold besorgen (bis Mo 15.03.)
