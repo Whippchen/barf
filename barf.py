@@ -1,5 +1,7 @@
 # Erzeugt barf.ics aus bestand.csv, plan.csv, futter.csv und stand.txt. Aufruf im Repo-Ordner: python3 -I barf.py
-import csv, datetime as dt, math, re
+import csv, datetime as dt, math, re, sys, os
+from zoneinfo import ZoneInfo
+HEUTE=dt.datetime.now(ZoneInfo('Europe/Berlin')).date()
 STAND=dt.date.fromisoformat(open('stand.txt',encoding='utf-8').read().strip()); HORIZONT=STAND+dt.timedelta(100); ZYKLUS=21
 WD={'Mo':0,'Di':1,'Mi':2,'Do':3,'Fr':4,'Sa':5,'So':6}; TAG=['Mo','Di','Mi','Do','Fr','Sa','So']
 f=lambda d:f"{TAG[d.weekday()]} {d.strftime('%d.%m.')}"
@@ -56,6 +58,21 @@ for h in dict.fromkeys(b['haendler'] for b in best):
         events.append(dict(h=h,datum=erst-dt.timedelta(7),erst=erst,abhol=abhol,ende=ende,urlaub=urlaub,menge=menge,leer=leer,vorschau=n>0))
         # Kauf einbuchen: Bestand am Ende von erst-1 plus Kauf
         stock={z:vor[z]+menge[z] for z in stock}; t=erst-dt.timedelta(1); n+=1
+# --erledigt "<Händler>" JJJJ-MM-TT: vorgeschlagene Menge der fälligen Fahrt als gekauft buchen,
+# Bestand aller Zutaten auf das Ende dieses Tages umrechnen, bestand.csv und stand.txt schreiben, Kalender neu erzeugen
+if len(sys.argv)==4 and sys.argv[1]=='--erledigt':
+    hd,D=sys.argv[2],dt.date.fromisoformat(sys.argv[3])
+    ev=next(e for e in events if e['h']==hd and not e['vorschau'])
+    for b in best:
+        g=int(b['bestand_g']); d=STAND+dt.timedelta(1)
+        while d<=D: g=max(0,g-day(d,b['zutat'])); d+=dt.timedelta(1)
+        if b['haendler']==hd: g+=ev['menge'][b['zutat']]
+        b['bestand_g']=str(g)
+    with open('bestand.csv','w',encoding='utf-8',newline='') as fh:
+        w=csv.DictWriter(fh,fieldnames=list(best[0].keys()),delimiter=';',lineterminator='\n'); w.writeheader(); w.writerows(best)
+    with open('stand.txt','w',encoding='utf-8') as fh: fh.write(D.isoformat()+'\n')
+    sys.stdout.flush()
+    os.execv(sys.executable,[sys.executable,'-I',sys.argv[0]])
 for e in events:
     print(e['h'],'Erinnerung',f(e['datum']),'abholen',f(e['abhol']),'reicht bis',f(e['ende']),{k:v for k,v in e['menge'].items() if v})
 def fold(line):
@@ -82,11 +99,18 @@ for e in events:
     nicht=[z for z,m in e['menge'].items() if not m]
     if nicht: teile.append("Nicht nötig: "+", ".join(nicht)+" (reicht bis zur nächsten Fahrt).")
     if e['vorschau']: teile.append("\nVorschau: gilt, wenn die vorige Bestellung wie geplant gekauft wurde.")
+    teile.append("\nErledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.")
     teile.append(f"\nBestand vom {STAND:%d.%m.%Y}, Plan {FUT[-1][1]} g pro BARF-Tag. Nach dem Einkauf neuen Bestand an Claude melden.")
-    titel=(f"Barfgold besorgen (bis {f(e['abhol'])})" if h=="Barfgold" else f"BARF bestellen: {h} (abholen bis {f(e['abhol'])})")
+    # Termin steht vom Erinnerungstag bis zum spätesten Abholtag; ist die fällige Fahrt nicht erledigt, wächst er täglich mit (Ariane, 12.12.2026)
+    bis=max(e['abhol'],e['datum']); ueber=not e['vorschau'] and HEUTE>bis
+    if ueber: bis=HEUTE
+    titel=("Überfällig: " if ueber else "")+(f"Barfgold besorgen (bis {f(e['abhol'])})" if h=="Barfgold" else f"BARF bestellen: {h} (abholen bis {f(e['abhol'])})")
     L+=['BEGIN:VEVENT',f"UID:barf-{slug(h)}-{e['datum']:%Y%m%d}@barf",f'DTSTAMP:{now}',
-        f"DTSTART;VALUE=DATE:{e['datum']:%Y%m%d}",f"DTEND;VALUE=DATE:{e['datum']+dt.timedelta(1):%Y%m%d}",
+        f"DTSTART;VALUE=DATE:{e['datum']:%Y%m%d}",f"DTEND;VALUE=DATE:{bis+dt.timedelta(1):%Y%m%d}",
         f"SUMMARY:{esc(titel)}",f"DESCRIPTION:{esc(chr(10).join(teile))}",'TRANSP:TRANSPARENT',
         'BEGIN:VALARM','ACTION:DISPLAY',f"DESCRIPTION:{esc(titel)}",'TRIGGER;RELATED=START:PT9H','END:VALARM','END:VEVENT']
 L.append('END:VCALENDAR')
-open('barf.ics','w',encoding='utf-8',newline='').write('\r\n'.join(fold(x) for x in L)+'\r\n')
+neu='\r\n'.join(fold(x) for x in L)+'\r\n'
+ohne=lambda t:re.sub(r'DTSTAMP:\S+','',t)
+alt=open('barf.ics',encoding='utf-8',newline='').read() if os.path.exists('barf.ics') else ''
+if ohne(alt)!=ohne(neu): open('barf.ics','w',encoding='utf-8',newline='').write(neu)  # nur bei echter Änderung schreiben
