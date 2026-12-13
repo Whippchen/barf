@@ -11,6 +11,8 @@ for r in csv.DictReader(open('plan.csv',encoding='utf-8'),delimiter=';'):
 # Futtermenge: plan.csv gilt für 700 g pro BARF-Tag, futter.csv (ab;gramm) sagt, ab wann welche Menge gilt
 BASIS=700
 FUT=sorted((dt.date.fromisoformat(r['ab']),int(r['gramm'])) for r in csv.DictReader(open('futter.csv',encoding='utf-8'),delimiter=';'))
+# puffer.txt: so viele Gramm pro BARF-Tag rechnet der Kalender zusätzlich zur Rechner-Menge (Sicherheitsreserve, Ariane 13.12.2026)
+PUFFER=int(open('puffer.txt',encoding='utf-8').read().strip()) if os.path.exists('puffer.txt') else 0
 def gramm_am(d):
     g=FUT[0][1]
     for a,v in FUT:
@@ -20,10 +22,10 @@ best=list(csv.DictReader(open('bestand.csv',encoding='utf-8'),delimiter=';'))
 OFFEN={"Lehner's":{1,2,3,4}}
 ZU={"Lehner's":[(dt.date(2026,12,24),dt.date(2027,1,10))]}
 def offen(h,d): return (h not in OFFEN or d.weekday() in OFFEN[h]) and not any(a<=d<=b for a,b in ZU.get(h,[]))
-day=lambda d,z: round(plan.get(d.weekday(),{}).get(z,0)*gramm_am(d)/BASIS)
-def bedarf(z,a,b):
+day=lambda d,z,p=0: round(plan.get(d.weekday(),{}).get(z,0)*(gramm_am(d)+p)/BASIS)  # p: Puffer nur für Bestellmengen
+def bedarf(z,a,b,p=0):
     s=0;d=a
-    while d<=b: s+=day(d,z); d+=dt.timedelta(1)
+    while d<=b: s+=day(d,z,p); d+=dt.timedelta(1)
     return s
 events=[]
 for h in dict.fromkeys(b['haendler'] for b in best):
@@ -53,7 +55,7 @@ for h in dict.fromkeys(b['haendler'] for b in best):
         vor={z:max(0,stock[z]-bedarf(z,t+dt.timedelta(1),erst-dt.timedelta(1))) for z in stock}
         menge={}
         for z in stock:
-            need=bedarf(z,erst,ende)-vor[z]
+            need=bedarf(z,erst,ende,PUFFER)-vor[z]
             menge[z]=0 if need<=0 else math.ceil(need/pack[z])*pack[z]
         events.append(dict(h=h,datum=erst-dt.timedelta(7),erst=erst,abhol=abhol,ende=ende,urlaub=urlaub,menge=menge,leer=leer,vorschau=n>0))
         # Kauf einbuchen: Bestand am Ende von erst-1 plus Kauf
@@ -100,7 +102,7 @@ for e in events:
     if nicht: teile.append("Nicht nötig: "+", ".join(nicht)+" (reicht bis zur nächsten Fahrt).")
     if e['vorschau']: teile.append("\nVorschau: gilt, wenn die vorige Bestellung wie geplant gekauft wurde.")
     teile.append("\nErledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.")
-    teile.append(f"\nBestand vom {STAND:%d.%m.%Y}, Plan {FUT[-1][1]} g pro BARF-Tag. Nach dem Einkauf neuen Bestand an Claude melden.")
+    teile.append(f"\nBestand vom {STAND:%d.%m.%Y}, Plan {FUT[-1][1]} g pro BARF-Tag, Bestellmengen mit {FUT[-1][1]+PUFFER} g gerechnet. Nach dem Einkauf neuen Bestand an Claude melden.")
     # Termin steht vom Erinnerungstag bis zum spätesten Abholtag; ist die fällige Fahrt nicht erledigt, wächst er täglich mit (Ariane, 12.12.2026)
     bis=max(e['abhol'],e['datum']); ueber=not e['vorschau'] and HEUTE>bis
     if ueber: bis=HEUTE

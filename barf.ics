@@ -6,19 +6,19 @@ X-WR-CALNAME:BARF
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:barf-lehner-s-20261214@barf
-DTSTAMP:20261212T202849Z
+DTSTAMP:20261213T071626Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261219
 SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 18.12.)
 DESCRIPTION:Alles für Mo 21.12. bis einschl. Di 12.01..\nAbholen späteste
  ns Fr 18.12. (Lehner's: Di–Fr vormittags).\nBetriebsferien 24.12.–10.0
  1.2027: Menge reicht bis zur ersten Abholung danach (Di 12.01.).\n\nEinkau
- fsliste:\nRindfleisch durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nP
- ansen grün: 2\,0 kg\nHühnerkarkasse: 1\,5 kg\nRinderniere: 0\,5 kg\nNich
- t nötig: Rinderleber (reicht bis zur nächsten Fahrt).\n\nErledigt? Claud
- e sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahin bleib
- t der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g pro BARF-Tag. 
- Nach dem Einkauf neuen Bestand an Claude melden.
+ fsliste:\nRindfleisch durchwachsen: 2\,5 kg\nRindfleisch mager: 2\,0 kg\nP
+ ansen grün: 2\,0 kg\nHühnerkarkasse: 2\,0 kg\nRinderleber: 0\,5 kg\nRind
+ erniere: 1\,0 kg\n\nErledigt? Claude sagen: „<Laden> erledigt“ oder ne
+ uen Bestand melden. Bis dahin bleibt der Termin stehen.\n\nBestand vom 10.
+ 12.2026\, Plan 700 g pro BARF-Tag\, Bestellmengen mit 800 g gerechnet. Nac
+ h dem Einkauf neuen Bestand an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -27,92 +27,74 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barf-lehner-s-20270107@barf
-DTSTAMP:20261212T202849Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270114
-SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 13.01.)
-DESCRIPTION:Alles für Do 14.01. bis einschl. Mi 03.02..\nAbholen späteste
- ns Mi 13.01. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,0 kg
+UID:barf-lehner-s-20270111@barf
+DTSTAMP:20261213T071626Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270116
+SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 15.01.)
+DESCRIPTION:Alles für Mo 18.01. bis einschl. So 07.02..\nAbholen späteste
+ ns Fr 15.01. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
+ h durchwachsen: 2\,5 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
+ \nHühnerkarkasse: 2\,0 kg\nRinderleber: 0\,5 kg\nNicht nötig: Rindernier
+ e (reicht bis zur nächsten Fahrt).\n\nVorschau: gilt\, wenn die vorige Be
+ stellung wie geplant gekauft wurde.\n\nErledigt? Claude sagen: „<Laden> 
+ erledigt“ oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.
+ \n\nBestand vom 10.12.2026\, Plan 700 g pro BARF-Tag\, Bestellmengen mit 8
+ 00 g gerechnet. Nach dem Einkauf neuen Bestand an Claude melden.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:BARF bestellen: Lehner's (abholen bis Fr 15.01.)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barf-lehner-s-20270205@barf
+DTSTAMP:20261213T071626Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270212
+SUMMARY:BARF bestellen: Lehner's (abholen bis Do 11.02.)
+DESCRIPTION:Alles für Fr 12.02. bis einschl. Do 04.03..\nAbholen späteste
+ ns Do 11.02. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
+ h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
  \nHühnerkarkasse: 2\,0 kg\nRinderleber: 1\,0 kg\nRinderniere: 0\,5 kg\n\n
  Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
  Erledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. 
  Bis dahin bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g
-  pro BARF-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
+  pro BARF-Tag\, Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen 
+ Bestand an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Lehner's (abholen bis Mi 13.01.)
+DESCRIPTION:BARF bestellen: Lehner's (abholen bis Do 11.02.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barf-lehner-s-20270128@barf
-DTSTAMP:20261212T202849Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270204
-SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 03.02.)
-DESCRIPTION:Alles für Do 04.02. bis einschl. Mi 24.02..\nAbholen späteste
- ns Mi 03.02. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
- \nHühnerkarkasse: 1\,5 kg\nRinderleber: 0\,5 kg\nRinderniere: 0\,5 kg\n\n
- Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
- Erledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. 
- Bis dahin bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g
-  pro BARF-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Lehner's (abholen bis Mi 03.02.)
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:barf-lehner-s-20270218@barf
-DTSTAMP:20261212T202849Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270225
-SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 24.02.)
-DESCRIPTION:Alles für Do 25.02. bis einschl. Mi 17.03..\nAbholen späteste
- ns Mi 24.02. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,0 kg\nPansen grün: 1\,0 kg
+UID:barf-lehner-s-20270301@barf
+DTSTAMP:20261213T071626Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270306
+SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 05.03.)
+DESCRIPTION:Alles für Mo 08.03. bis einschl. So 28.03..\nAbholen späteste
+ ns Fr 05.03. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
+ h durchwachsen: 2\,5 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,0 kg
  \nHühnerkarkasse: 2\,0 kg\nRinderleber: 0\,5 kg\nRinderniere: 0\,5 kg\n\n
  Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
  Erledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. 
  Bis dahin bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g
-  pro BARF-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
+  pro BARF-Tag\, Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen 
+ Bestand an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Lehner's (abholen bis Mi 24.02.)
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:barf-lehner-s-20270311@barf
-DTSTAMP:20261212T202849Z
-DTSTART;VALUE=DATE:20270311
-DTEND;VALUE=DATE:20270318
-SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 17.03.)
-DESCRIPTION:Alles für Do 18.03. bis einschl. Mi 07.04..\nAbholen späteste
- ns Mi 17.03. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
- \nHühnerkarkasse: 1\,5 kg\nRinderleber: 0\,5 kg\nRinderniere: 0\,5 kg\n\n
- Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
- Erledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. 
- Bis dahin bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g
-  pro BARF-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BARF bestellen: Lehner's (abholen bis Mi 17.03.)
+DESCRIPTION:BARF bestellen: Lehner's (abholen bis Fr 05.03.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20261212@barf
-DTSTAMP:20261212T202849Z
+DTSTAMP:20261213T071626Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261219
 SUMMARY:Barfgold besorgen (bis Fr 18.12.)
@@ -121,7 +103,8 @@ DESCRIPTION:Alles für Sa 19.12. bis einschl. Fr 08.01..\nSpätestens Fr 18
  nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nErledigt
  ? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahi
  n bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g pro BAR
- F-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
+ F-Tag\, Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen Bestand 
+ an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -131,17 +114,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270102@barf
-DTSTAMP:20261212T202849Z
+DTSTAMP:20261213T071626Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270109
 SUMMARY:Barfgold besorgen (bis Fr 08.01.)
 DESCRIPTION:Alles für Sa 09.01. bis einschl. Fr 29.01..\nSpätestens Fr 08
- .01. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nKalbsmilz: 0\,5 kg\
+ .01. holen.\n\nEinkaufsliste:\nHühnermägen: 1\,0 kg\nKalbsmilz: 0\,5 kg\
  nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nVorschau
  : gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\nErledigt
  ? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahi
  n bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g pro BAR
- F-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
+ F-Tag\, Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen Bestand 
+ an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -150,62 +134,63 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barf-barfgold-20270123@barf
-DTSTAMP:20261212T202849Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270130
-SUMMARY:Barfgold besorgen (bis Fr 29.01.)
-DESCRIPTION:Alles für Sa 30.01. bis einschl. Fr 19.02..\nSpätestens Fr 29
- .01. holen.\n\nEinkaufsliste:\nHühnerherzen: 0\,5 kg\nHühnermägen: 0\,5
-  kg\nKalbsmilz: 0\,5 kg\n\nVorschau: gilt\, wenn die vorige Bestellung wie
+UID:barf-barfgold-20270128@barf
+DTSTAMP:20261213T071626Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270204
+SUMMARY:Barfgold besorgen (bis Mi 03.02.)
+DESCRIPTION:Alles für Do 04.02. bis einschl. Mi 24.02..\nSpätestens Mi 03
+ .02. holen.\n\nEinkaufsliste:\nHühnerherzen: 0\,5 kg\nHühnermägen: 0\,5
+  kg\nKalbsmilz: 1\,0 kg\n\nVorschau: gilt\, wenn die vorige Bestellung wie
   geplant gekauft wurde.\n\nErledigt? Claude sagen: „<Laden> erledigt“ 
  oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.\n\nBestand 
- vom 10.12.2026\, Plan 700 g pro BARF-Tag. Nach dem Einkauf neuen Bestand a
- n Claude melden.
+ vom 10.12.2026\, Plan 700 g pro BARF-Tag\, Bestellmengen mit 800 g gerechn
+ et. Nach dem Einkauf neuen Bestand an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Barfgold besorgen (bis Fr 29.01.)
+DESCRIPTION:Barfgold besorgen (bis Mi 03.02.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:barf-barfgold-20270213@barf
-DTSTAMP:20261212T202849Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270220
-SUMMARY:Barfgold besorgen (bis Fr 19.02.)
-DESCRIPTION:Alles für Sa 20.02. bis einschl. Fr 12.03..\nSpätestens Fr 19
- .02. holen.\n\nEinkaufsliste:\nHühnermägen: 1\,0 kg\nKalbsmilz: 0\,5 kg\
- nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nVorschau
- : gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\nErledigt
- ? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahi
- n bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g pro BAR
- F-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Barfgold besorgen (bis Fr 19.02.)
-TRIGGER;RELATED=START:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:barf-barfgold-20270309@barf
-DTSTAMP:20261212T202849Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270316
-SUMMARY:Barfgold besorgen (bis Mo 15.03.)
-DESCRIPTION:Alles für Di 16.03. bis einschl. Mo 05.04..\nSpätestens Mo 15
+UID:barf-barfgold-20270227@barf
+DTSTAMP:20261213T071626Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270306
+SUMMARY:Barfgold besorgen (bis Fr 05.03.)
+DESCRIPTION:Alles für Sa 06.03. bis einschl. Fr 26.03..\nSpätestens Fr 05
  .03. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nKalbsmilz: 0\,5 kg\
  nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nVorschau
  : gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\nErledigt
  ? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahi
  n bleibt der Termin stehen.\n\nBestand vom 10.12.2026\, Plan 700 g pro BAR
- F-Tag. Nach dem Einkauf neuen Bestand an Claude melden.
+ F-Tag\, Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen Bestand 
+ an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Barfgold besorgen (bis Mo 15.03.)
+DESCRIPTION:Barfgold besorgen (bis Fr 05.03.)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:barf-barfgold-20270320@barf
+DTSTAMP:20261213T071626Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270327
+SUMMARY:Barfgold besorgen (bis Fr 26.03.)
+DESCRIPTION:Alles für Sa 27.03. bis einschl. Fr 16.04..\nSpätestens Fr 26
+ .03. holen.\n\nEinkaufsliste:\nHühnerherzen: 0\,5 kg\nHühnermägen: 1\,0
+  kg\nKalbsmilz: 0\,5 kg\n\nVorschau: gilt\, wenn die vorige Bestellung wie
+  geplant gekauft wurde.\n\nErledigt? Claude sagen: „<Laden> erledigt“ 
+ oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.\n\nBestand 
+ vom 10.12.2026\, Plan 700 g pro BARF-Tag\, Bestellmengen mit 800 g gerechn
+ et. Nach dem Einkauf neuen Bestand an Claude melden.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Barfgold besorgen (bis Fr 26.03.)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
