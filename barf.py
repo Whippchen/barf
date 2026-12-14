@@ -62,9 +62,14 @@ for h in dict.fromkeys(b['haendler'] for b in best):
         stock={z:vor[z]+menge[z] for z in stock}; t=erst-dt.timedelta(1); n+=1
 # --erledigt "<Händler>" JJJJ-MM-TT: vorgeschlagene Menge der fälligen Fahrt als gekauft buchen,
 # Bestand aller Zutaten auf das Ende dieses Tages umrechnen, bestand.csv und stand.txt schreiben, Kalender neu erzeugen
-if len(sys.argv)==4 and sys.argv[1]=='--erledigt':
+# optional dahinter tatsächlich gekaufte Mengen: "Zutat=Gramm" (fehlende Zutaten: 0 g gekauft)
+if len(sys.argv)>=4 and sys.argv[1]=='--erledigt':
     hd,D=sys.argv[2],dt.date.fromisoformat(sys.argv[3])
     ev=next(e for e in events if e['h']==hd and not e['vorschau'])
+    if len(sys.argv)>4:
+        ev['menge']={b['zutat']:0 for b in best if b['haendler']==hd}
+        for a in sys.argv[4:]:
+            z,g=a.rsplit('=',1); assert z in ev['menge'], z; ev['menge'][z]=int(g)
     for b in best:
         g=int(b['bestand_g']); d=STAND+dt.timedelta(1)
         while d<=D: g=max(0,g-day(d,b['zutat'])); d+=dt.timedelta(1)
