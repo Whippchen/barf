@@ -6,7 +6,7 @@ X-WR-CALNAME:BARF
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:barf-lehner-s-20270115@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270122
 SUMMARY:BARF bestellen: Lehner's (abholen bis Do 21.01.)
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270205@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270212
 SUMMARY:BARF bestellen: Lehner's (abholen bis Do 11.02.)
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270301@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270306
 SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 05.03.)
@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270322@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270327
 SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 26.03.)
@@ -93,17 +93,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20261212@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261219
 SUMMARY:Barfgold besorgen (bis Fr 18.12.)
 DESCRIPTION:Alles für Sa 19.12. bis einschl. Fr 08.01..\nSpätestens Fr 18
- .12. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nKalbsmilz: 0\,5 kg\
- nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nErledigt
- ? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahi
- n bleibt der Termin stehen.\n\nBestand vom 18.12.2026\, Plan 700 g pro BAR
- F-Tag\, Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen Bestand 
- an Claude melden.
+ .12. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nNicht nötig: Hühn
+ erherzen\, Kalbsmilz (reicht bis zur nächsten Fahrt).\n\nErledigt? Claude
+  sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahin bleibt
+  der Termin stehen.\n\nBestand vom 18.12.2026\, Plan 700 g pro BARF-Tag\, 
+ Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen Bestand an Claud
+ e melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -113,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270102@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270109
 SUMMARY:Barfgold besorgen (bis Fr 08.01.)
@@ -134,17 +134,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270128@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270204
 SUMMARY:Barfgold besorgen (bis Mi 03.02.)
 DESCRIPTION:Alles für Do 04.02. bis einschl. Mi 24.02..\nSpätestens Mi 03
- .02. holen.\n\nEinkaufsliste:\nHühnerherzen: 0\,5 kg\nHühnermägen: 0\,5
-  kg\nKalbsmilz: 1\,0 kg\n\nVorschau: gilt\, wenn die vorige Bestellung wie
-  geplant gekauft wurde.\n\nErledigt? Claude sagen: „<Laden> erledigt“ 
- oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.\n\nBestand 
- vom 18.12.2026\, Plan 700 g pro BARF-Tag\, Bestellmengen mit 800 g gerechn
- et. Nach dem Einkauf neuen Bestand an Claude melden.
+ .02. holen.\n\nEinkaufsliste:\nHühnermägen: 0\,5 kg\nKalbsmilz: 1\,0 kg\
+ nNicht nötig: Hühnerherzen (reicht bis zur nächsten Fahrt).\n\nVorschau
+ : gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\nErledigt
+ ? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahi
+ n bleibt der Termin stehen.\n\nBestand vom 18.12.2026\, Plan 700 g pro BAR
+ F-Tag\, Bestellmengen mit 800 g gerechnet. Nach dem Einkauf neuen Bestand 
+ an Claude melden.
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -154,7 +155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270227@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270306
 SUMMARY:Barfgold besorgen (bis Fr 05.03.)
@@ -175,7 +176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270320@barf
-DTSTAMP:20261214T105040Z
+DTSTAMP:20261215T143800Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270327
 SUMMARY:Barfgold besorgen (bis Fr 26.03.)
