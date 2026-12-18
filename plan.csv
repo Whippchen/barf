@@ -1,27 +1,25 @@
 wochentag;zutat;gramm
-Mo;Pansen grün;256
+Mo;Pansen grün;290
 Mo;Hühnerkarkasse;115
 Mo;Rinderniere;70
 Mo;Rindfleisch durchwachsen;45
-Mo;Kalbsmilz;34
 Mo;Rinderleber;40
-Di;Rindfleisch mager;376
+Di;Rindfleisch mager;350
 Di;Hühnerkarkasse;115
-Di;Kalbsmilz;34
+Di;Kalbsmilz;60
 Di;Rinderleber;40
-Do;Rindfleisch durchwachsen;271
+Do;Rindfleisch durchwachsen;250
 Do;Rindfleisch mager;105
 Do;Hühnerkarkasse;115
-Do;Kalbsmilz;34
+Do;Kalbsmilz;55
 Do;Rinderleber;40
-Fr;Rindfleisch durchwachsen;306
+Fr;Rindfleisch durchwachsen;340
 Fr;Hühnerkarkasse;115
 Fr;Rinderniere;70
-Fr;Kalbsmilz;34
 Fr;Rinderleber;40
 Sa;Hühnermägen;180
-Sa;Pansen grün;146
+Sa;Pansen grün;125
 Sa;Hühnerkarkasse;115
-Sa;Kalbsmilz;34
+Sa;Kalbsmilz;55
 Sa;Hühnerherzen;55
 Sa;Rinderleber;40
