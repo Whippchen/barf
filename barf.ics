@@ -6,7 +6,7 @@ X-WR-CALNAME:BARF
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
 UID:barf-lehner-s-20270119@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270123
 SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 22.01.)
@@ -27,13 +27,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270209@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270213
 SUMMARY:BARF bestellen: Lehner's (abholen bis Fr 12.02.)
 DESCRIPTION:Alles für Di 16.02. bis einschl. Mo 08.03..\nAbholen späteste
  ns Fr 12.02. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 1\,5 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,0 kg
+ h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,0 kg
  \nHühnerkarkasse: 1\,5 kg\nRinderleber: 0\,6 kg\nNicht nötig: Rindernier
  e (reicht bis zur nächsten Fahrt).\n\nVorschau: gilt\, wenn die vorige Be
  stellung wie geplant gekauft wurde.\n\nErledigt? Claude sagen: „<Laden> 
@@ -49,13 +49,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270304@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270311
 SUMMARY:BARF bestellen: Lehner's (abholen bis Mi 10.03.)
 DESCRIPTION:Alles für Do 11.03. bis einschl. Mi 31.03..\nAbholen späteste
  ns Mi 10.03. (Lehner's: Di–Fr vormittags).\n\nEinkaufsliste:\nRindfleisc
- h durchwachsen: 2\,0 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
+ h durchwachsen: 1\,5 kg\nRindfleisch mager: 1\,5 kg\nPansen grün: 1\,5 kg
  \nHühnerkarkasse: 2\,0 kg\nRinderleber: 0\,7 kg\nRinderniere: 0\,5 kg\n\n
  Vorschau: gilt\, wenn die vorige Bestellung wie geplant gekauft wurde.\n\n
  Erledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. 
@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-lehner-s-20270326@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270402
 SUMMARY:BARF bestellen: Lehner's (abholen bis Do 01.04.)
@@ -93,7 +93,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20261219@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261226
 SUMMARY:Barfgold besorgen (bis Fr 25.12.)
@@ -113,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270123@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270130
 SUMMARY:Barfgold besorgen (bis Fr 29.01.)
@@ -134,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270216@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270223
 SUMMARY:Barfgold besorgen (bis Mo 22.02.)
@@ -155,7 +155,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:barf-barfgold-20270320@barf
-DTSTAMP:20261218T102502Z
+DTSTAMP:20261218T102523Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270327
 SUMMARY:Barfgold besorgen (bis Fr 26.03.)
