@@ -106,7 +106,7 @@ for e in events:
     nicht=[z for z,m in e['menge'].items() if not m]
     if nicht: teile.append("Nicht nötig: "+", ".join(nicht)+" (reicht bis zur nächsten Fahrt).")
     if e['vorschau']: teile.append("\nVorschau: gilt, wenn die vorige Bestellung wie geplant gekauft wurde.")
-    teile.append("\nErledigt? Claude sagen: „<Laden> erledigt“ oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.")
+    teile.append(f"\nErledigt? Claude sagen: „{e['h']} erledigt“ oder neuen Bestand melden. Bis dahin bleibt der Termin stehen.")
     teile.append(f"\nBestand vom {STAND:%d.%m.%Y}, Plan {FUT[-1][1]} g pro BARF-Tag, Bestellmengen mit {FUT[-1][1]+PUFFER} g gerechnet. Nach dem Einkauf neuen Bestand an Claude melden.")
     # Termin steht vom Erinnerungstag bis zum spätesten Abholtag; ist die fällige Fahrt nicht erledigt, wächst er täglich mit (Ariane, 12.12.2026)
     bis=max(e['abhol'],e['datum']); ueber=not e['vorschau'] and HEUTE>bis
